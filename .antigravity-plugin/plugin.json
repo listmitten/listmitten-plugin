@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "listmitten",
+  "displayName": "ListMitten",
+  "version": "1.0.0+prong.5",
+  "description": "Lists your AI agent keeps for you: packing lists, groceries, reading lists and checklists.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Make me a packing list for a weekend away.",
+    "Show my lists with the most recently updated first and the number of unchecked items on each."
+  ],
+  "author": {
+    "name": "ListMitten",
+    "url": "https://listmitten.com"
+  },
+  "homepage": "https://listmitten.com/help",
+  "repository": "https://github.com/listmitten/listmitten-plugin",
+  "keywords": [
+    "shopping list",
+    "to do list",
+    "list maker",
+    "personal task manager",
+    "travel checklist",
+    "books to read",
+    "track chores",
+    "share shopping lists",
+    "prioritize tasks"
+  ]
+}

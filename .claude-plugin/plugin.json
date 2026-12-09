@@ -1,0 +1,24 @@
+{
+  "name": "listmitten",
+  "displayName": "ListMitten",
+  "version": "1.0.0+prong.5",
+  "description": "Lists your AI agent keeps for you: packing lists, groceries, reading lists and checklists.",
+  "author": {
+    "name": "ListMitten",
+    "url": "https://listmitten.com"
+  },
+  "homepage": "https://listmitten.com",
+  "repository": "https://github.com/listmitten/listmitten-plugin",
+  "keywords": [
+    "shopping list",
+    "to do list",
+    "list maker",
+    "personal task manager",
+    "travel checklist",
+    "books to read",
+    "track chores",
+    "share shopping lists",
+    "prioritize tasks"
+  ],
+  "icon": "./assets/logo.svg"
+}
