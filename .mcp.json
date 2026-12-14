@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "listmitten": {
+      "type": "http",
+      "url": "https://listmitten.com/mcp"
+    }
+  }
+}
