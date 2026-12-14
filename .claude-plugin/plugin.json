@@ -1,7 +1,7 @@
 {
   "name": "listmitten",
   "displayName": "ListMitten",
-  "version": "1.0.0+prong.6",
+  "version": "1.0.0+prong.6.rerender.1",
   "description": "Lists your AI agent keeps for you: packing lists, groceries, reading lists and checklists.",
   "author": {
     "name": "ListMitten",
@@ -21,6 +21,6 @@
     "share shopping lists",
     "prioritize tasks"
   ],
-  "icon": "./assets/logo.svg",
+  "icon": "./assets/logo.png",
   "privacyPolicyUrl": "https://listmitten.com/privacy"
 }
