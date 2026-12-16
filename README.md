@@ -1,4 +1,4 @@
-![ListMitten](assets/logo.png)
+![ListMitten](assets/logo.svg)
 
 # ListMitten
 
